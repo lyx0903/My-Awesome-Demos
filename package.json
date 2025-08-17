@@ -1,0 +1,19 @@
+{
+  "name": "lyx-vitepress",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "demos:dev": "vitepress dev docs",
+    "demos:build": "vitepress build docs",
+    "demos:preview": "vitepress preview docs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "vitepress": "^2.0.0-alpha.11"
+  },
+  "type": "module"
+}
