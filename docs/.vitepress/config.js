@@ -24,11 +24,12 @@ export default defineConfig({
         text: "demos",
         collapsed: true, //可折叠
         items: [
-          { text: "渐变文字", link: "/gradient-text" },
-          { text: "进度条", link: "/progress-bar" },
-          { text: "图片水平垂直居中", link: "/picture-centering" },
+          { text: "GradientText 渐变文字", link: "/gradient-text" },
+          { text: "Progress 进度条", link: "/progress-bar" },
+          { text: "PictureCentering 图片居中", link: "/picture-centering" },
           { text: "Tabs 标签页", link: "/tabs" },
           { text: "NavMenu 导航菜单", link: "/nav-menu" },
+          { text: "Carousel 轮播", link: "/carousel" },
         ],
       },
       {

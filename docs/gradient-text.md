@@ -1,7 +1,4 @@
----
-outline: deep
----
-
+# GradientText 渐变文字
 <style>
 .gradient-text{
   background: linear-gradient(to right, #ff8a00, #e52e71);  
@@ -11,8 +8,6 @@ outline: deep
   display: inline-block;
 }
 </style>
-
-# 渐变文字
 
 渐变文字样式和代码如下：
 

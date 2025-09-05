@@ -1,7 +1,4 @@
----
-outline: deep
----
-
+# PictureCentering 图片居中
 <style>
 .wrap{
   display: flex;
@@ -71,7 +68,6 @@ outline: deep
 }
 </style>
 
-# 图片垂直水平居中
 
 ## flex 实现（推荐）
 
