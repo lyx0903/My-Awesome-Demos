@@ -27,20 +27,22 @@ export default defineConfig({
           { text: "渐变文字", link: "/gradient-text" },
           { text: "进度条", link: "/progress-bar" },
           { text: "图片水平垂直居中", link: "/picture-centering" },
+          { text: "Tabs 标签页", link: "/tabs" },
+          { text: "NavMenu 导航菜单", link: "/nav-menu" },
         ],
       },
       {
-        text: "代码片段",
+        text: "API",
         collapsed: true,
         items: [
           { text: "Markdown Examples", link: "/markdown-examples" },
           { text: "Runtime API Examples", link: "/api-examples" },
           { text: "符号使用", link: "/symbol" },
-
         ],
       },
     ],
 
+    // 带有图标的社交帐户链接
     // socialLinks: [
     //   { icon: "github", link: "https://github.com/vuejs/vitepress" },
     // ],
@@ -53,8 +55,8 @@ export default defineConfig({
 
     // 页脚
     footer: {
-      message: "Released under the MIT License.",
-      copyright: "Copyright © 2019-present Evan You",
+      message: "✨ 代码与灵感在此生长 ✨",
+      copyright: "Copyright © 2019 - 2025 Evan You",
     },
 
     //上一篇/下一篇文字
@@ -66,7 +68,22 @@ export default defineConfig({
     },
 
     // # 最后更新时间
-    lastUpdated: true,
+    // lastUpdated: true,
+    lastUpdated: {
+      text: "最后更新于",
+      formatOptions: {
+        year: "numeric", // 四位年份（如：2025）
+        month: "2-digit", // 两位月份（如：09）
+        day: "2-digit", // 两位日期（如：05）
+        hour: "2-digit", // 两位小时（24小时制，如：23）
+        minute: "2-digit", // 两位分钟（如：29）
+        hour12: false, // 禁用12小时制，使用24小时制
+
+        // 以下是默认设置
+        // dateStyle: "full",日期显示为最完整的格式：年月日星期，如果不显示星期，值改成 long
+        // timeStyle: "medium", //时间显示为中等详细程度：时分秒
+      },
+    },
 
     // 搜索
     search: {
