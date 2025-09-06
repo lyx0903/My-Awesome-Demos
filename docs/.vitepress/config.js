@@ -30,6 +30,8 @@ export default defineConfig({
           { text: "Tabs 标签页", link: "/tabs" },
           { text: "NavMenu 导航菜单", link: "/nav-menu" },
           { text: "Carousel 轮播", link: "/carousel" },
+          { text: "CardOrn 卡片装饰", link: "/card-orn" },
+          { text: "Ellipsis 超出显示省略号", link: "/ellipsis" },
         ],
       },
       {
